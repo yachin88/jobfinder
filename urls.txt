@@ -297,7 +297,7 @@ https://raipur.lakshmipur.gov.bd/
 https://ramganj.lakshmipur.gov.bd/
 https://ramgati.lakshmipur.gov.bd/
 https://kamalnagar.lakshmipur.gov.bd/
-
+https://www.senakalyan.org/dynamic_page/load_page/54
 https://investbangladesh.gov.bd/notices
 https://personaldivision.portal.gov.bd
 https://publicdivision.portal.gov.bd
@@ -739,3 +739,4 @@ https://btcl.gov.bd/pages/notices
 https://bscplc.gov.bd/pages/notices
 https://bscl.portal.gov.bd/pages/notices
 https://mocsla.portal.gov.bd/pages/notices
+https://savoy.com.bd/career
